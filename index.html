@@ -1,0 +1,177 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Présentation LangGraph</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f9;
+            color: #333;
+        }
+        header {
+            background-color: #0f172a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #1e293b;
+            padding: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        nav a {
+            color: white;
+            margin: 5px 10px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        section {
+            padding: 30px;
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            margin-top: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #0f172a;
+        }
+        pre {
+            background: #0f172a;
+            color: #e2e8f0;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #0f172a;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body><header>
+    <h1>Présentation de LangGraph</h1>
+    <p>Framework avancé pour les applications d'intelligence artificielle</p>
+</header><nav>
+    <a href="#intro">Introduction</a>
+    <a href="#definition">Définition</a>
+    <a href="#objectifs">Objectifs</a>
+    <a href="#concepts">Concepts</a>
+    <a href="#fonctionnement">Fonctionnement</a>
+    <a href="#architecture">Architecture</a>
+    <a href="#difference">LangChain vs LangGraph</a>
+    <a href="#cas">Cas d'utilisation</a>
+    <a href="#exemple">Exemple</a>
+    <a href="#avantages">Avantages</a>
+    <a href="#conclusion">Conclusion</a>
+</nav><section id="intro">
+    <h2>1. Introduction</h2>
+    <p>
+        Avec l'évolution de l'intelligence artificielle, les applications deviennent de plus en plus complexes.
+        Les outils classiques ne suffisent plus pour gérer des logiques avancées.
+        LangGraph apporte une solution moderne pour structurer ces systèmes.
+    </p>
+</section><section id="definition">
+    <h2>2. Définition</h2>
+    <p>
+        LangGraph est une extension du framework LangChain qui permet de créer des applications IA
+        basées sur des graphes d'états.
+    </p>
+</section><section id="objectifs">
+    <h2>3. Objectifs</h2>
+    <ul>
+        <li>Créer des agents intelligents</li>
+        <li>Gérer des workflows complexes</li>
+        <li>Implémenter des décisions dynamiques</li>
+        <li>Permettre des boucles et conditions</li>
+        <li>Améliorer les conversations IA</li>
+    </ul>
+</section><section id="concepts">
+    <h2>4. Concepts clés</h2>
+    <ul>
+        <li><strong>State :</strong> Données partagées</li>
+        <li><strong>Node :</strong> Étape ou action</li>
+        <li><strong>Edge :</strong> Transition entre étapes</li>
+        <li><strong>Graph :</strong> Structure globale</li>
+    </ul>
+</section><section id="fonctionnement">
+    <h2>5. Fonctionnement</h2>
+    <ol>
+        <li>Entrée utilisateur</li>
+        <li>Analyse</li>
+        <li>Décision</li>
+        <li>Exécution</li>
+        <li>Réponse</li>
+    </ol>
+</section><section id="architecture">
+    <h2>6. Architecture</h2>
+    <pre>
+Utilisateur
+   ↓
+Analyse
+   ↓
+Décision
+   ↓
+Action
+   ↓
+Réponse
+    </pre>
+</section><section id="difference">
+    <h2>7. Différence avec LangChain</h2>
+    <ul>
+        <li>LangChain : linéaire</li>
+        <li>LangGraph : non linéaire</li>
+        <li>LangChain : simple</li>
+        <li>LangGraph : avancé</li>
+    </ul>
+</section><section id="cas">
+    <h2>8. Cas d'utilisation</h2>
+    <ul>
+        <li>Chatbots intelligents</li>
+        <li>Assistants IA</li>
+        <li>Analyse de documents</li>
+        <li>Automatisation</li>
+    </ul>
+</section><section id="exemple">
+    <h2>9. Exemple de code</h2>
+    <pre>
+from langgraph.graph import StateGraphdef analyse(state): state["msg"] += " analysé" return state
+
+def reponse(state): state["msg"] += " répondu" return state
+
+app = StateGraph(dict) </pre>
+
+</section><section id="avantages">
+    <h2>10. Avantages et limites</h2>
+    <h3>Avantages</h3>
+    <ul>
+        <li>Flexible</li>
+        <li>Puissant</li>
+        <li>Adapté aux systèmes complexes</li>
+    </ul>
+    <h3>Limites</h3>
+    <ul>
+        <li>Complexe</li>
+        <li>Nécessite une expertise</li>
+    </ul>
+</section><section id="conclusion">
+    <h2>12. Conclusion</h2>
+    <p>
+        LangGraph est un outil essentiel pour créer des applications IA avancées.
+        Il permet de gérer des logiques complexes et d'améliorer les performances des systèmes intelligents.
+    </p>
+</section><footer>
+    <p>Présentation réalisée par Youan Innocent</p>
+</footer></body>
+</html>
